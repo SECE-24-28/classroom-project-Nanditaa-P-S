@@ -20,7 +20,10 @@ const ImpactAtGlance = () => {
       value: "1000+",
       bg: "rgb(227, 255, 240)",
       img: "https://aptitudeguruhem.com/static/media/books.d290f0589bd8ed867b77.png",
-    },
+    }
+    
+    ,
+
     {
       label: "Professional Trainers",
       value: "150",
@@ -50,5 +53,4 @@ const ImpactAtGlance = () => {
     </GlanceWrapper>
   );
 };
-
 export default ImpactAtGlance;
