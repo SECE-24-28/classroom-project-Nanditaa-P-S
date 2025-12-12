@@ -3,7 +3,6 @@ import styled from "styled-components";
 export const FormWrapper = styled.div`
   width: 90%;
   max-width: 900px;
-  margin: 40px auto;
   padding: 30px;
   background: #f8f8f8;
   border-radius: 12px;
